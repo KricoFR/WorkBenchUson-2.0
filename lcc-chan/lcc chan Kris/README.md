@@ -48,3 +48,5 @@ Base URL: `https://Asignacion_en_Teams.png/api`
 **Comentarios**
 * `GET /subforums/:name/posts/:id/comments` - ver comentarios de un post
 * `POST /subforums/:name/posts/:id/comments` - agregar comentario
+
+proyecto estudiantil hecho con fines educativos y con asistencia de agentes de IA

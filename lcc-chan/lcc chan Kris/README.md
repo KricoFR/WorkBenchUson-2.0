@@ -1,6 +1,6 @@
 # lcc-chan
 
-Foro web sencillo hecho con React, Vite y Tailwind.
+Foro web hecho con React, Vite y Tailwind.
 
 Aquí se pueden crear y ver subforos (y editar su descripción), publicar, editar o borrar posts (con opción de imagen por URL), filtrarlos/ordenarlos, dar like o dislike y dejar comentarios.
 
@@ -26,7 +26,7 @@ npm run dev
 
 ## Endpoints
 
-Base URL: `https://157.245.161.37/api`
+Base URL: `https://Asignacion_en_Teams.png/api`
 
 **Subforos**
 * `GET /subforums` - listar subforos
